@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Root font and text settings */
+:root {
+font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+line-height: 1.5;
+font-weight: 400;
+
+font-synthesis: none;
+text-rendering: optimizeLegibility;
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+}
+
+/* Wooden-style background */
+.bg-wood {
+background-color: #deb887; /* base wood color */
+background-image:
+repeating-linear-gradient(
+45deg,
+rgba(160, 82, 45, 0.2),
+rgba(160, 82, 45, 0.2) 1px,
+transparent 1px,
+transparent 5px
+),
+repeating-linear-gradient(
+-45deg,
+rgba(139, 69, 19, 0.1),
+rgba(139, 69, 19, 0.1) 1px,
+transparent 1px,
+transparent 6px
+);
+background-size: cover;
+}
